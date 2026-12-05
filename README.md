@@ -1,17 +1,10 @@
 <div align="center">
 
-<img src="./assets/profile-hero.svg" alt="Pranshu Sahu — Software Engineering, Data and AI" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=170&color=0:0B1020,48:1E3A8A,100:0F766E&text=PRANSHU%20SAHU&fontSize=42&fontColor=F8FAFC&fontAlignY=42&desc=SOFTWARE%20ENGINEERING%20%20%E2%80%A2%20%20DATA%20%26%20AI&descSize=15&descColor=BAE6FD&descAlignY=72" alt="Pranshu Sahu profile banner" />
 
-<p>
-  <a href="#-who-i-am"><img src="https://img.shields.io/badge/01-ABOUT-192640?style=flat-square&labelColor=0B1220&color=455D8A" /></a>
-  <a href="#-selected-work"><img src="https://img.shields.io/badge/02-PROJECTS-192640?style=flat-square&labelColor=0B1220&color=267D80" /></a>
-  <a href="#-toolkit"><img src="https://img.shields.io/badge/03-TOOLKIT-192640?style=flat-square&labelColor=0B1220&color=5A649D" /></a>
-  <a href="#-currently-exploring"><img src="https://img.shields.io/badge/04-NOW-192640?style=flat-square&labelColor=0B1220&color=477C63" /></a>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=900&color=7DD3FC&center=true&vCenter=true&width=720&lines=Building+useful+software.;Exploring+data+and+intelligent+systems.;Learning+deeply.+Engineering+thoughtfully." alt="Typing introduction" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=2600&pause=850&color=70DCD4&center=true&vCenter=true&width=820&lines=I+like+building+things+that+are+actually+useful.;I+care+about+what+happens+behind+the+interface.;Software+%2B+Data+%2B+AI+%E2%80%94+one+systematic+step+at+a+time." alt="Animated introduction" />
-
-<a href="https://github.com/Praanshuu"><img src="https://img.shields.io/badge/GitHub-Praanshuu-111827?style=for-the-badge&logo=github&logoColor=white" /></a>
+[![GitHub](https://img.shields.io/badge/GitHub-Praanshuu-111827?style=flat&logo=github&logoColor=white)](https://github.com/Praanshuu)
 
 </div>
 
@@ -19,102 +12,93 @@
 
 ## ◈ Who I am
 
-I'm **Pranshu**, a developer interested in the space where **software engineering, data and AI** meet.
+I'm interested in the intersection of **software engineering, data engineering, and AI**. I enjoy taking a problem from an initial idea to a working application, understanding the systems behind it, and improving the quality of the implementation along the way.
 
-I like working across the stack: taking an idea, shaping its data model, building the API and interface, and figuring out how to make the whole thing dependable. I'm just as interested in understanding the fundamentals underneath the tools.
+- Building full-stack applications and backend services
+- Exploring data systems, analytics, and practical machine learning
+- Learning about system design, reliability, and secure application development
+- Interested in useful AI applications and LLM-powered workflows
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>01 / SOFTWARE ENGINEERING</strong><br/><br/>
-      Full-stack applications · Backend systems · REST APIs · Authentication · Databases · Docker
-    </td>
-    <td width="50%" valign="top">
-      <strong>02 / DATA & INTELLIGENT SYSTEMS</strong><br/><br/>
-      Python · SQL · Analytics · Machine learning fundamentals · Big Data · LLM applications
-    </td>
-  </tr>
-</table>
+## ◈ Current focus
+
+| Software engineering | Data & AI |
+|:--|:--|
+| React, Next.js, Node.js, Django | Python, SQL, Pandas, NumPy |
+| REST APIs, authentication, backend design | Statistics, machine learning fundamentals |
+| PostgreSQL, MongoDB, Redis | Big Data platforms and data processing |
+| Docker, Git, testing, deployment | Practical AI and LLM applications |
 
 ## ◈ Selected work
 
-A few projects that show the kind of problems I enjoy working on.
+### [Autograder](https://github.com/Praanshuu/Autograder)
+An automated assessment platform for creating assignments, collecting submissions, and evaluating code. The project explores role-based workflows, backend architecture, and isolated code execution.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>⌘ <a href="https://github.com/Praanshuu/Autograder">Autograder</a></h3>
-      <sub>FULL-STACK PLATFORM / CODE EXECUTION</sub>
-      <p>An assessment platform for creating assignments, collecting submissions and evaluating code. Includes role-based workflows and Docker-backed execution.</p>
-      <p><code>React</code> <code>Django REST</code> <code>PostgreSQL</code> <code>Redis</code> <code>Docker</code> <code>Celery</code> <code>MinIO</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>◉ <a href="https://github.com/Praanshuu/COLLEX">COLLEX</a></h3>
-      <sub>CAMPUS PRODUCT / MARKETPLACE</sub>
-      <p>A college community product combining a student marketplace, roommate discovery, OCR-assisted ID verification and messaging workflows.</p>
-      <p><code>Next.js</code> <code>TypeScript</code> <code>Prisma</code> <code>PostgreSQL</code> <code>Clerk</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>◇ <a href="https://github.com/Praanshuu/verifyAura">VerifyAura</a></h3>
-      <sub>BACKEND SYSTEM / CERTIFICATE VERIFICATION</sub>
-      <p>A certificate management and verification platform with public verification flows, role-based administration, event workflows and audit logging.</p>
-      <p><code>TypeScript</code> <code>Node.js</code> <code>Express</code> <code>Supabase</code> <code>Clerk</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>⚡ <a href="https://github.com/Praanshuu/Lumen">Lumen</a></h3>
-      <sub>REAL-WORLD PROBLEM / EV DISCOVERY</sub>
-      <p>An EV charging station discovery project focused on helping users explore charging locations and station information.</p>
-      <p><code>JavaScript</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>Maps APIs</code></p>
-    </td>
-  </tr>
-</table>
+`React` `Django REST Framework` `PostgreSQL` `Redis` `Docker` `Celery` `MinIO`
 
-<div align="center">
-  <sub>More experiments, coursework and builds live in the <a href="https://github.com/Praanshuu?tab=repositories">repository archive</a>.</sub>
-</div>
+### [COLLEX](https://github.com/Praanshuu/COLLEX)
+A college-focused marketplace and community application with listings, roommate discovery, student verification, and messaging workflows.
+
+`Next.js` `TypeScript` `PostgreSQL` `Prisma` `Clerk`
+
+### [VerifyAura](https://github.com/Praanshuu/verifyAura)
+A certificate management and verification platform with public verification, role-based administration, event workflows, and audit logging.
+
+`TypeScript` `Node.js` `Express` `Supabase` `PostgreSQL` `Clerk`
+
+### [Lumen](https://github.com/Praanshuu/Lumen)
+An EV charging station discovery and booking application using mapping and charging-station data APIs.
+
+`JavaScript` `Node.js` `Express` `MongoDB` `HERE Maps` `Open Charge Map`
 
 ## ◈ Toolkit
 
 <div align="center">
 
-**LANGUAGES & FRAMEWORKS**
+<img src="https://skillicons.dev/icons?i=python,java,js,ts,react,nextjs,nodejs,django,express,postgres,mongodb,redis,docker,git,linux&perline=8" alt="Technology stack icons" />
 
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,react,nextjs,nodejs,django,express&perline=9" alt="Languages and frameworks" />
+</div>
 
-**DATA, DATABASES & INFRASTRUCTURE**
+## ◈ Activity // live signal
 
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,docker,git,linux,tailwind,vscode&perline=8" alt="Databases and tools" />
+<div align="center">
+
+<a href="https://github.com/Praanshuu">
+  <img src="https://streak-stats.demolab.com/?user=Praanshuu&theme=dark&hide_border=true&background=0D1424&ring=58D9D0&fire=8B9CFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=58D9D0&sideLabels=B8C7DD&dates=8296B2&locale=en" alt="GitHub current streak, longest streak and total contributions" height="180" />
+</a>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Praanshuu&custom_title=Contribution%20Pulse%20%E2%80%94%20Last%2031%20Days&bg_color=0D1424&color=D5DEEE&title_color=58D9D0&line=58D9D0&point=8B9CFF&area_color=1A2D4B&area=true&hide_border=true&radius=12&days=31" alt="GitHub contribution activity over the last 31 days" width="96%" />
+
+</div>
+
+### ◈ Contribution matrix // animated
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Praanshuu/Praanshuu/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Praanshuu/Praanshuu/output/github-contribution-grid-snake.svg" />
+  <img alt="Animated snake moving through my GitHub contribution grid" src="https://raw.githubusercontent.com/Praanshuu/Praanshuu/output/github-contribution-grid-snake.svg" width="96%" />
+</picture>
+
+<sub>Contribution snake regenerated automatically every day by GitHub Actions.</sub>
 
 </div>
 
 ## ◈ Currently exploring
 
-| Area | What I'm working to understand |
-|:--|:--|
-| **Data engineering** | Data pipelines, distributed processing and modern data platforms |
-| **Machine learning** | Statistics, model evaluation and practical ML workflows |
-| **Backend engineering** | API design, database choices, reliability and secure execution |
-| **Problem solving** | Data structures, algorithms and writing clearer solutions |
+- Data engineering and modern data platforms
+- Machine learning fundamentals and model evaluation
+- Backend architecture, API design, and secure code execution
+- Data structures, algorithms, and practical problem solving
 
-## ◈ GitHub activity
+## ◈ Connect
 
-<div align="center">
+The best way to reach me is through [GitHub](https://github.com/Praanshuu).
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Praanshuu&show_icons=true&hide_border=true&bg_color=0D1424&title_color=83DCD5&icon_color=9AA9FF&text_color=D5DEEE&rank_icon=github" alt="GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Praanshuu&layout=compact&hide_border=true&bg_color=0D1424&title_color=83DCD5&text_color=D5DEEE&langs_count=8" alt="Most used languages" />
-
-</div>
-
-## ◈ A little about how I work
-
-I prefer understanding a problem over rushing to a tool. I like clean interfaces, thoughtful data models, readable code, and systems that behave predictably beyond the happy path.
+---
 
 <div align="center">
 
 **BUILD WITH INTENT · LEARN IN PUBLIC · KEEP IMPROVING**
-
-<a href="https://github.com/Praanshuu?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-111827?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 </div>
