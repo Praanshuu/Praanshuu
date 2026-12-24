@@ -5,7 +5,7 @@
 <p align="center">
   <strong>Software Engineering · Data · Machine Learning</strong>
   <br />
-  Curious about how software is built, how data becomes useful, and how intelligent systems learn.
+  Interested in building useful software, working with data, and understanding intelligent systems.
 </p>
 
 ---
@@ -14,32 +14,30 @@
 
 Hi, I'm Pranshu.
 
-I'm interested in the ideas and engineering behind software, data, and machine learning. I like understanding concepts from the fundamentals, experimenting with tools, and connecting what I learn to practical problems.
+I'm interested in the ideas and engineering behind software, data, and machine learning. I enjoy exploring how applications are built, how data is processed and understood, and how machine learning models work.
 
-At the moment, I'm strengthening my foundations in data analytics, data engineering, and practical machine learning while continuing to work on core software development skills.
-
-## Areas I'm exploring
+## Areas of interest
 
 | Software development | Data and analytics | Machine learning |
 |---|---|---|
 | Python, Java, JavaScript, TypeScript | SQL, NumPy, Pandas | scikit-learn, TensorFlow |
-| APIs and backend fundamentals | Statistics and data visualization | Model training and evaluation |
-| React, Node.js, Django | Data warehouses and processing | Neural network fundamentals |
+| APIs and backend development | Statistics and data visualization | Model development and evaluation |
+| React, Node.js, Django | Data platforms and processing | Neural network fundamentals |
 
-These are areas I'm learning and working with—not a claim of equal proficiency in every tool.
+## Currently exploring
 
-## Current learning focus
+- **Data analytics:** statistics, data analysis, and visualization.
+- **Data engineering:** data storage, transformation, and processing with modern platforms.
+- **Machine learning:** model fundamentals, training, and evaluation.
 
-- **Analytics:** building stronger intuition in statistics, analysis, and communicating insights.
-- **Data engineering:** understanding how data is stored, transformed, and processed across modern platforms.
-- **Machine learning:** learning the fundamentals behind models, optimization, and evaluation—not just how to call a library.
-- **Problem solving:** improving my ability to reason through programming problems and write clear, efficient solutions.
+## A few things I've worked on
 
-## How I like to learn
+You can also explore a few repositories I've worked on:
 
-Understand the concept → work through a small example → implement it → test what happens → write down what I learned.
-
-This profile will evolve as I learn. Expect notes, experiments, and work in progress—not a list of skills claimed for appearance.
+- [Autograder](https://github.com/Praanshuu/Autograder) — an automated assessment platform.
+- [COLLEX](https://github.com/Praanshuu/COLLEX) — a marketplace and community platform for college students.
+- [VerifyAura](https://github.com/Praanshuu/verifyAura) — a certificate management and verification platform.
+- [Lumen](https://github.com/Praanshuu/Lumen) — an EV charging station locator.
 
 ---
 
