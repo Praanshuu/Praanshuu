@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="360" viewBox="0 0 1440 360" role="img" aria-labelledby="title desc">
+  <title id="title">Pranshu Sahu — Software, Data and Machine Learning</title>
+  <desc id="desc">A restrained dark navy banner with subtle grid lines and abstract data paths.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#09111F"/>
+      <stop offset="0.58" stop-color="#111F34"/>
+      <stop offset="1" stop-color="#102B32"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8EA7FF"/>
+      <stop offset="0.55" stop-color="#62D8CF"/>
+      <stop offset="1" stop-color="#B7E69A"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#B9C9DF" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#4CCFC4" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#4CCFC4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1440" height="360" rx="24" fill="url(#bg)"/>
+  <rect width="1440" height="360" rx="24" fill="url(#grid)"/>
+  <ellipse cx="1220" cy="170" rx="340" ry="260" fill="url(#glow)"/>
+  <g fill="none" stroke="url(#accent)" stroke-width="1.5" opacity="0.22">
+    <path d="M890 0V92H1010V160H1160V220H1440"/>
+    <path d="M1010 360V292H1110V250H1260V180H1440"/>
+    <path d="M1180 0V52H1280V112H1440"/>
+    <path d="M850 300H960V250H1040"/>
+  </g>
+  <g fill="#70D8D0" opacity="0.7">
+    <circle cx="1010" cy="92" r="3"/>
+    <circle cx="1160" cy="160" r="3"/>
+    <circle cx="1110" cy="292" r="3"/>
+    <circle cx="1280" cy="52" r="3"/>
+  </g>
+  <g transform="translate(86 67)">
+    <text x="0" y="0" fill="#9FB4CE" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="4">PRANSHU SAHU</text>
+    <rect x="0" y="27" width="78" height="3" rx="1.5" fill="url(#accent)"/>
+    <text x="0" y="124" fill="#F2F6FC" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="58" font-weight="750" letter-spacing="-1.5">Software · Data · ML</text>
+    <text x="2" y="174" fill="#B7C6D9" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22">Learning the ideas and systems behind useful, intelligent software.</text>
+    <text x="2" y="236" fill="#7F96B3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="2.2">LEARN THE FUNDAMENTALS  /  EXPERIMENT  /  IMPROVE</text>
+  </g>
+  <text x="1350" y="322" text-anchor="end" fill="#8097B0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">01 — ONGOING</text>
+</svg>
